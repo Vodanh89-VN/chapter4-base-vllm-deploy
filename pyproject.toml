@@ -1,0 +1,11 @@
+[project]
+name = "chapter4-base-vllm-deploy"
+version = "0.1.0"
+description = "Base repository for deploying self-host vLLM models"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "huggingface_hub"
+]
+
+[dependency-groups]
+dev = []

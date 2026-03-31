@@ -1,0 +1,18 @@
+model:
+  name: Qwen/Qwen3-0.6B
+  #kiểu số của weight model
+  dtype: float16
+
+runtime:
+  #context length tối đa
+  max_model_len: 1024
+  #cho phép vLLM dùng bao nhiêu % VRAM
+  gpu_memory_utilization: 0.95
+  #dùng RAM thay cho VRAM
+  cpu_offload_gb: 10
+  #thời gian chờ model khởi động
+  startup_timeout: 600
+
+notes:
+  generation_config_mode: vllm
+  description: Baseline teaching config for MoE models on 24 GiB GPU.
